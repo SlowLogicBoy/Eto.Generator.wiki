@@ -2,9 +2,9 @@
 
 ## GridView
 
-[Basic Usage](BasicGridViewUsage.md)
+[Basic Usage](Basic-GridViewGenerator-usage)
 
-[GridViewGeneratorSettings](GridViewGeneratorSettings.md)
+[GridViewGeneratorSettings](GridViewGeneratorSettings)
 
 [IGridCellConverter](IGridCellConverter.md)
 
