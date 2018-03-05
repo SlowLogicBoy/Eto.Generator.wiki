@@ -6,6 +6,6 @@
 
 [GridViewGeneratorSettings](GridViewGeneratorSettings)
 
-[IGridCellConverter](IGridCellConverter.md)
+[IGridCellConverter](IGridCellConverter)
 
 [Dependency Injection](GridView-DependencyInjection)
