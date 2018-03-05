@@ -11,4 +11,4 @@ var gridView = new GridViewGenerator().GetGridView<MyModel>(gridViewGeneratorSet
 
 Result:
 
-![humanizer]()
+![humanizer](https://raw.githubusercontent.com/SlowLogicBoy/Eto.Generator/master/Resources/Humanizer.PNG)
