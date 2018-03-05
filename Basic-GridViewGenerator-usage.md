@@ -1,3 +1,10 @@
+Basically call:
+```csharp
+var gridView = new GridViewGenerator().GetGridView<MyModel>();
+```
+
+Full Code:
+
 [Using dotnet script](https://github.com/filipw/dotnet-script)
 
 ```csharp
