@@ -1,4 +1,7 @@
-# GridView
+# Eto.Generators
+
+## GridView
+
 [Basic Usage](BasicGridViewUsage.md)
 
 [GridViewGeneratorSettings](GridViewGeneratorSettings.md)
