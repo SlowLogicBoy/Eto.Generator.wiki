@@ -8,4 +8,4 @@
 
 [IGridCellConverter](IGridCellConverter.md)
 
-[Dependency Injection](GridViewDependencyInjection.md)
+[Dependency Injection](GridView DependencyInjection)
